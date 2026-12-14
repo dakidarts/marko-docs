@@ -13,4 +13,4 @@ Do not edit the HTML by hand - edit the generator and rebuild:
 Screenshots live in `assets/screens/` and are captured from the running app
 (`scripts/capture_screenshots.py` for public pages). Rebuild after any UI change.
 
-Built 2026-12-14 - MarkO 1.0.0.
+Built 2026-12-15 - MarkO 1.0.0.
