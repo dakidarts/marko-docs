@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reference - MarkO Documentation</title>
+<meta name="description" content="URLs, commands, models, sections and template tags.">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://marko.dakidarts.com/reference.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="MarkO">
+<meta property="og:title" content="Reference">
+<meta property="og:description" content="URLs, commands, models, sections and template tags.">
+<meta property="og:url" content="https://marko.dakidarts.com/reference.html">
+<meta property="og:image" content="https://marko.dakidarts.com/assets/screens/storefront-home.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#364127">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<script>try{var t=localStorage.getItem('marko-docs-theme');if(t)document.documentElement.dataset.theme=t;}catch(e){}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,700;1,9..144,600&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,700;1,9..40,400&display=swap">
+<link rel="stylesheet" href="assets/docs.css">
+</head>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="topbar">
+  <div class="topbar-inner">
+    <button class="icon-btn mobile-nav-toggle" type="button" data-nav-toggle aria-label="Open documentation menu" aria-controls="docsNav" aria-expanded="false">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"></path></svg>
+    </button>
+    <a class="brand" href="index.html" aria-label="MarkO documentation home">
+      <img class="brand-mark" src="assets/mark.svg" alt="" width="32" height="32">
+      <span class="brand-word">MarkO</span>
+      <span class="brand-docs">Documentation</span>
+    </a>
+    <nav class="topnav" aria-label="Primary">
+      <a href="features.html">Features</a>
+      <a href="overview.html">Manual</a>
+      <a href="deployment.html">Deploy</a>
+      <a class="topnav-demo" href="https://demo-marko.dakidarts.com" target="_blank" rel="noopener">Live demo
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 5h5v5M19 5l-7 7M11 5H6a1 1 0 0 0-1 1v12a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-5"></path></svg>
+      </a>
+    </nav>
+    <div class="top-actions">
+      <button class="icon-btn" type="button" data-search-open aria-label="Search documentation" title="Search documentation (Ctrl+K)">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-3.5-3.5"></path></svg>
+      </button>
+      <button class="icon-btn" type="button" data-theme-toggle aria-label="Toggle colour theme" title="Toggle colour theme">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3 7 7 0 0 0 21 12.8Z"></path></svg>
+      </button>
+      <a class="btn btn-primary btn-sm buy-link" href="https://dakidarts.com/shop/marko/" target="_blank" rel="noopener">Buy MarkO</a>
+    </div>
+  </div>
+</header>
+<div class="layout">
+  <aside class="sidebar" id="docsNav" aria-label="Documentation">
+  <div class="sidebar-inner">
+    <a class="nav-home" href="index.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1Z"></path></svg> Home</a>
+    <div class="nav-group"><div class="nav-group-title">Start here</div><ul><li><a href="overview.html">Overview</a></li><li><a href="installation.html">Installation</a></li><li><a href="configuration.html">Configuration</a></li></ul></div><div class="nav-group"><div class="nav-group-title">Product</div><ul><li><a href="features.html">Features</a></li><li><a href="content-studio.html">Content Studio</a></li><li><a href="commerce.html">Commerce</a></li><li><a href="newsletter.html">Newsletter</a></li><li><a href="email-studio.html">Email Studio</a></li><li><a href="operations.html">Operations</a></li></ul></div><div class="nav-group"><div class="nav-group-title">Ship it</div><ul><li><a href="deployment.html">Deployment</a></li><li><a href="licensing.html">Licensing</a></li><li><a href="distribution.html">Distribution</a></li><li><a href="updates.html">Updates</a></li><li><a href="testing.html">Testing & QA</a></li></ul></div><div class="nav-group"><div class="nav-group-title">Reference</div><ul><li><a href="reference.html" class='is-active' aria-current='page'>Reference</a></li></ul></div>
+    <div class="nav-card">
+      <div class="nav-card-title">Try it live</div>
+      <p>Browse the read-only demo of every public and staff surface.</p>
+      <a class="btn btn-outline btn-sm" href="https://demo-marko.dakidarts.com" target="_blank" rel="noopener">Open the demo</a>
+    </div>
+  </div>
+</aside>
+<div class="sidebar-backdrop" data-nav-close hidden></div>
+  <main class="content" id="main">
+    <div class="page-head">
+  <div class="crumbs"><a href="index.html">Docs</a> / Reference</div>
+  <h1>Reference</h1>
+  <p>URLs, commands, models and the section catalogue in one place.</p>
+  <div class="page-meta">
+    <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg> Updated 2026-12-14</span>
+    <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2Z"/></svg> MarkO 1.0.0</span>
+    <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m12 2 9 5-9 5-9-5Z"/><path d="m3 12 9 5 9-5"/><path d="m3 17 9 5 9-5"/></svg> Django 5.2</span>
+  </div>
+</div>
+
+<h2 id="urls">URL map</h2>
+<div class="table-wrap"><table><thead><tr><th>URL</th><th>Surface</th></tr></thead><tbody><tr><td>/</td><td>Home (CMS page)</td></tr><tr><td>/shop/</td><td>Product archive</td></tr><tr><td>/product/&lt;slug&gt;/</td><td>Product detail</td></tr><tr><td>/blog/</td><td>Journal archive</td></tr><tr><td>/blog/&lt;slug&gt;/</td><td>Post detail</td></tr><tr><td>/blog/feed.xml</td><td>Journal RSS</td></tr><tr><td>/projects/</td><td>Projects archive</td></tr><tr><td>/projects/&lt;slug&gt;/</td><td>Project detail</td></tr><tr><td>/services/</td><td>Services archive</td></tr><tr><td>/services/&lt;slug&gt;/</td><td>Service detail</td></tr><tr><td>/pages/&lt;slug&gt;/</td><td>Policy pages</td></tr><tr><td>/about/</td><td>About</td></tr><tr><td>/faq/</td><td>FAQ</td></tr><tr><td>/subscription/</td><td>Weekly boxes</td></tr><tr><td>/contact/</td><td>Contact form</td></tr><tr><td>/search/</td><td>Site search</td></tr><tr><td>/cart/</td><td>Cart</td></tr><tr><td>/checkout/</td><td>Checkout</td></tr><tr><td>/track-order/</td><td>Order tracking</td></tr><tr><td>/thank-you/</td><td>Thank-you</td></tr><tr><td>/wishlist/</td><td>Wishlist (redirects to account)</td></tr><tr><td>/account/</td><td>Customer account</td></tr><tr><td>/accounts/login/</td><td>Sign in</td></tr><tr><td>/accounts/signup/</td><td>Register</td></tr><tr><td>/sitemap.xml</td><td>Sitemap</td></tr><tr><td>/robots.txt</td><td>Robots</td></tr><tr><td>/health/</td><td>JSON health check</td></tr><tr><td>/space/</td><td>Staff console</td></tr><tr><td>/studio/</td><td>Content Studio</td></tr><tr><td>/space/license/</td><td>License (Dakidarts)</td></tr></tbody></table></div>
+
+<h2 id="commands">Management commands</h2>
+<div class="table-wrap"><table><thead><tr><th>Command</th><th>Purpose</th></tr></thead><tbody><tr><td>seed_marko</td><td>Seed content, owner and optional demo data</td></tr><tr><td>migrate / makemigrations</td><td>Schema</td></tr><tr><td>collectstatic</td><td>Static assets</td></tr><tr><td>test apps</td><td>The full test suite</td></tr><tr><td>compilemessages / makemessages</td><td>Translation catalogues</td></tr></tbody></table></div>
+
+<h2 id="models">Models by app</h2>
+<div class="table-wrap"><table><thead><tr><th>App</th><th>Models</th></tr></thead><tbody><tr><td>core</td><td>SiteSettings, ThemeSettings, SocialLink, Menu, MenuItem, AuditLog, Redirect, HealthCheck</td></tr><tr><td>accounts</td><td>User, StaffInvite, Address, LoginEvent</td></tr><tr><td>media_library</td><td>MediaFolder, MediaAsset</td></tr><tr><td>taxonomy</td><td>TaxonomyTerm</td></tr><tr><td>catalog</td><td>ProductCategory, ProductTag, Product, ProductVariant, Review, WishlistItem</td></tr><tr><td>commerce</td><td>Cart, CartItem, AddressSnapshot, Coupon, ShippingZone, Order, OrderItem, OrderEvent, Payment, PaymentWebhookEvent, Subscription</td></tr><tr><td>content</td><td>PostCategory, PostTag, Author, Post, PostComment, ProjectCategory, Project, ServiceCategory, Service, Faq, TeamMember, Testimonial, SubscriptionPlan, PolicyPage</td></tr><tr><td>cms</td><td>Page, PageBlock, PageRevision, PageLock, SectionPreset</td></tr><tr><td>newsletter</td><td>EmailList, Subscriber, Segment, EmailTemplate, Campaign, CampaignEmail, EmailProviderConfig, NewsletterEvent</td></tr><tr><td>notifications</td><td>Notification</td></tr><tr><td>banners</td><td>Banner, BannerEvent</td></tr><tr><td>support</td><td>ContactMessage, SupportTicket, TicketMessage, CannedResponse</td></tr><tr><td>analytics</td><td>VisitorSession, PageView, DailyMetric, SearchQuery</td></tr><tr><td>licensing</td><td>License, LicenseValidationLog, LicenseHubSettings</td></tr></tbody></table></div>
+
+<h2 id="sections">The 70 sections</h2>
+<div class="table-wrap"><table><thead><tr><th>Group</th><th>Sections</th></tr></thead><tbody><tr><td>Storefront</td><td>Announcement bar, site header, site footer</td></tr><tr><td>Heroes</td><td>Page hero, hero market, hero slider</td></tr><tr><td>Home</td><td>Trust strip, category carousel/grid, product grids, promo banners, discount, farm story, weekly boxes, how it works, latest blog, recipes, testimonials, stats, newsletter, app download, video, gallery</td></tr><tr><td>Layout</td><td>CTA band</td></tr><tr><td>Commerce</td><td>Shop toolbar/grid, product gallery/main/tabs, related, cart, wishlist, order summary, checkout</td></tr><tr><td>Journal</td><td>Journal grid, article, author card</td></tr><tr><td>Services & projects</td><td>Service grid/detail, process timeline, project grid/detail</td></tr><tr><td>Subscription</td><td>Plans, seasonal calendar, quality promise</td></tr><tr><td>Archives</td><td>Eight category/tag indexes</td></tr><tr><td>Utility</td><td>Contact, FAQ, policy, search hero, track order, thank you, 404</td></tr><tr><td>Account</td><td>Account overview, login, register</td></tr></tbody></table></div>
+
+<h2 id="tags">Template tags</h2>
+<div class="table-wrap"><table><thead><tr><th>Tag / filter</th><th>Library</th><th>Purpose</th></tr></thead><tbody><tr><td><code>products_for</code>, <code>product_categories</code>, <code>posts_for</code>, <code>services_for</code>, <code>projects_for</code></td><td>cms_tags</td><td>Query published content for sections</td></tr><tr><td><code>stars</code>, <code>money</code>, <code>media_url</code></td><td>cms_tags</td><td>Display helpers</td></tr><tr><td><code>cms_render</code></td><td>cms_tags</td><td>Render a CMS page's blocks inside any template</td></tr><tr><td><code>terms_index</code></td><td>cms_tags</td><td>Taxonomy terms for archive indexes</td></tr><tr><td><code>active_banner</code></td><td>cms_tags</td><td>The live banner for a slot</td></tr><tr><td><code>cart_summary</code></td><td>cms_tags</td><td>Cart count, total and items</td></tr><tr><td><code>query_replace</code>, <code>query_set</code>, <code>query_without</code></td><td>marko_tags</td><td>Pagination links that keep filters</td></tr><tr><td><code>money</code>, <code>initials</code>, <code>avatar_url</code>, <code>stars</code>, <code>percent</code></td><td>marko_tags</td><td>Formatting</td></tr></tbody></table></div>
+
+  </main>
+</div>
+<footer class="footer">
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <img src="assets/mark.svg" alt="" width="28" height="28">
+      <span>MarkO</span>
+      <span class="footer-dot-sep">/</span>
+      <span>Documentation</span>
+    </div>
+    <div class="footer-links">
+      <a href="https://demo-marko.dakidarts.com" target="_blank" rel="noopener">Demo</a>
+      <a href="https://dakidarts.com/shop/marko/" target="_blank" rel="noopener">Dakid Arts</a>
+      <a href="https://www.codester.com/dakidarts/" target="_blank" rel="noopener">Codester</a>
+      <a href="sitemap.xml">Sitemap</a>
+    </div>
+    <p class="footer-copy">© 2026 Dakid Arts. MarkO 1.0.0. Documentation built 2026-12-14.</p>
+  </div>
+</footer>
+<dialog class="lightbox" id="lightbox" aria-label="Screenshot preview">
+  <button class="lightbox-close" type="button" data-lightbox-close aria-label="Close preview">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"></path></svg>
+  </button>
+  <img id="lightboxImage" src="" alt="">
+  <p class="lightbox-caption" id="lightboxCaption"></p>
+</dialog>
+<dialog class="search-dialog" id="searchDialog" aria-label="Search documentation">
+  <form method="dialog" class="search-form">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-3.5-3.5"></path></svg>
+    <input id="searchInput" type="search" name="q" placeholder="Search the documentation" autocomplete="off" aria-label="Search">
+    <button class="icon-btn" value="close" aria-label="Close search">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"></path></svg>
+    </button>
+  </form>
+  <div class="search-results" id="searchResults"></div>
+</dialog>
+<script src="assets/docs.js"></script>
+</body>
+</html>
