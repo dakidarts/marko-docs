@@ -8,7 +8,7 @@
   <a href="https://marko.dakidarts.com"><img alt="Documentation" src="https://img.shields.io/badge/docs-marko.dakidarts.com-6BB252?style=for-the-badge"></a>
   <a href="https://demo-marko.dakidarts.com"><img alt="Live demo" src="https://img.shields.io/badge/demo-live-364127?style=for-the-badge"></a>
   <img alt="Django 5.2" src="https://img.shields.io/badge/Django-5.2-0C4B33?style=for-the-badge&logo=django&logoColor=white">
-  <img alt="Tests" src="https://img.shields.io/badge/tests-675%20passing-6BB252?style=for-the-badge">
+  <img alt="Tests" src="https://img.shields.io/badge/tests-698%20passing-6BB252?style=for-the-badge">
   <img alt="Editions" src="https://img.shields.io/badge/editions-Dakidarts%20%2F%20Codester%20%2F%20Demo-364127?style=for-the-badge">
 </p>
 <p align="center">
