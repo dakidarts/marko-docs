@@ -69,26 +69,42 @@
     <div class="page-head">
   <div class="crumbs"><a href="index.html">Docs</a> / Product</div>
   <h1>Email Studio</h1>
-  <p>Design transactional and campaign emails from blocks.</p>
+  <p>Design transactional and campaign emails in a WYSIWYG block editor.</p>
   <div class="page-meta">
-    <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg> Updated 2026-12-15</span>
+    <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg> Updated 2026-12-16</span>
     <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2Z"/></svg> MarkO 1.0.0</span>
     <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m12 2 9 5-9 5-9-5Z"/><path d="m3 12 9 5 9-5"/><path d="m3 17 9 5 9-5"/></svg> Django 5.2</span>
   </div>
 </div>
+<p class="lead">Email Studio is a full-screen, three-pane editor for every email MarkO sends - newsletters and campaigns, and every built-in transactional email. Designs are stored as validated blocks, rendered by one safe renderer and previewed live.</p>
 
-<h2 id="blocks">Email blocks</h2>
-<div class="table-wrap"><table><thead><tr><th>Block</th><th>Fields</th></tr></thead><tbody><tr><td>Heading</td><td>Text, level</td></tr><tr><td>Text</td><td>Paragraph</td></tr><tr><td>Image</td><td>URL, alt text, width</td></tr><tr><td>Button</td><td>Label, URL, alignment</td></tr><tr><td>Divider</td><td> - </td></tr><tr><td>Product card</td><td>Slug, title, price, image</td></tr><tr><td>Two columns</td><td>Left and right text</td></tr><tr><td>Footer / unsubscribe</td><td>Footer text</td></tr></tbody></table></div>
-
-<h2 id="editor">The editor</h2>
-<ol class="steps"><li><strong>Open a template</strong><p>Space -> Email templates -> a row -> the Studio button (or the editor button in the detail page).</p></li><li><strong>Insert blocks</strong><p>Click a block in the palette - it appends to the JSON list.</p></li><li><strong>Edit the JSON</strong><p>Change text, URLs and image links; the JSON is validated before saving.</p></li><li><strong>Preview</strong><p>The right pane re-renders the compiled HTML live.</p></li><li><strong>Test send</strong><p>Send the rendered email to yourself before saving.</p></li></ol>
+<h2 id="gallery">The template gallery</h2>
+<p><strong>Space &rarr; Email templates</strong> lists every design as a card with a live miniature preview in a fixed preview box. Filter by type (campaign or transactional), status and search; create a new template from a starter design, duplicate or delete.</p>
 <figure class="shot">
-  <button class="shot-frame" type="button" data-lightbox="assets/screens/email-studio.png" data-caption="Email Studio: palette, block JSON and live preview" aria-label="Enlarge: Email Studio: palette, block JSON and live preview">
-    <img src="assets/screens/email-studio.png" alt="Email Studio: palette, block JSON and live preview" loading="lazy" width="1440" height="900">
+  <button class="shot-frame" type="button" data-lightbox="assets/screens/email-studio.png" data-caption="Email Studio gallery: every template renders a live miniature preview" aria-label="Enlarge: Email Studio gallery: every template renders a live miniature preview">
+    <img src="assets/screens/email-studio.png" alt="Email Studio gallery: every template renders a live miniature preview" loading="lazy" width="1440" height="900">
     <span class="shot-zoom"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"></path></svg></span>
   </button>
-  <figcaption>Email Studio: palette, block JSON and live preview</figcaption>
+  <figcaption>Email Studio gallery: every template renders a live miniature preview</figcaption>
 </figure>
+
+<h2 id="blocks">Email blocks</h2>
+<div class="table-wrap"><table><thead><tr><th>Block</th><th>Fields</th></tr></thead><tbody><tr><td>Heading</td><td>Text, level (1-3), alignment, colour</td></tr><tr><td>Eyebrow</td><td>Text, alignment</td></tr><tr><td>Paragraph</td><td>Rich HTML content, alignment</td></tr><tr><td>Image</td><td>Media-library URL, alt text, link, width, caption</td></tr><tr><td>Button</td><td>Label, URL, alignment, colour</td></tr><tr><td>Product card</td><td>Title, price, photo from the library, link, slug, description</td></tr><tr><td>Quote</td><td>Quote text, attribution</td></tr><tr><td>Callout</td><td>Title, text, tone (info / success / warning)</td></tr><tr><td>Video link</td><td>Poster image, video URL, title</td></tr><tr><td>Columns</td><td>Left and right rich content</td></tr><tr><td>Signature</td><td>Name, role, note</td></tr><tr><td>Divider</td><td>Colour</td></tr><tr><td>Space</td><td>Height in pixels</td></tr><tr><td>Footer note</td><td>Text</td></tr></tbody></table></div>
+
+<h2 id="editor">The editor</h2>
+<ol class="steps"><li><strong>Open a design</strong><p>Space -> Email templates -> Edit in Studio. New templates start from a campaign starter or the starter for a built-in transactional email.</p></li><li><strong>Add blocks</strong><p>Pick from the palette on the left - blocks are grouped by category and searchable. Drag rows in the Structure panel to reorder.</p></li><li><strong>Edit on the right</strong><p>Select a block to edit it in the inspector. Image fields have a Select from library button that opens the media picker (or lets you upload).</p></li><li><strong>Watch the preview</strong><p>The centre pane refreshes through the preview-blocks API, with desktop, tablet and mobile widths. Undo and redo cover every edit.</p></li><li><strong>Save or publish</strong><p>Save draft keeps the status; Publish makes the design live. Test send emails the saved version with sample data for transactional placeholders.</p></li></ol>
+<figure class="shot">
+  <button class="shot-frame" type="button" data-lightbox="assets/screens/email-editor.png" data-caption="Email Studio editor: block palette, live preview and the heading inspector" aria-label="Enlarge: Email Studio editor: block palette, live preview and the heading inspector">
+    <img src="assets/screens/email-editor.png" alt="Email Studio editor: block palette, live preview and the heading inspector" loading="lazy" width="1440" height="900">
+    <span class="shot-zoom"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"></path></svg></span>
+  </button>
+  <figcaption>Email Studio editor: block palette, live preview and the heading inspector</figcaption>
+</figure>
+
+<h2 id="placeholders">Placeholders and transactionals</h2>
+<p>Block text and subjects support Django-template placeholders such as <code>{ order.order_number }</code>, <code>{ customer_name }</code>, <code>{ confirm_url }</code>, <code>{ product.title }</code>, <code>{ gift_card.code }</code> and <code>{ brand_name }</code>. Every built-in email has a starter design seeded as a draft with the override switch ready:</p>
+<div class="table-wrap"><table><thead><tr><th>Key</th><th>Email</th><th>Sends when</th></tr></thead><tbody><tr><td>order_confirmation</td><td>Order confirmation</td><td>An order is paid or covered by a gift card</td></tr><tr><td>order_shipped</td><td>Order shipped</td><td>An order goes out for delivery</td></tr><tr><td>order_refunded</td><td>Order refunded</td><td>An order is refunded</td></tr><tr><td>abandoned_cart</td><td>Abandoned cart reminder</td><td>The recover_carts command finds a stalled basket</td></tr><tr><td>contact_ack</td><td>Contact acknowledgement</td><td>The contact form is submitted</td></tr><tr><td>inbox_reply</td><td>Contact reply</td><td>Staff reply from the console inbox</td></tr><tr><td>newsletter_confirm</td><td>Newsletter confirmation</td><td>Double opt-in confirmation link</td></tr><tr><td>gift_card</td><td>Gift card email</td><td>A gift card is sent from the console</td></tr><tr><td>notification_digest</td><td>Notification digest</td><td>The digest command runs</td></tr><tr><td>stock_alert</td><td>Back-in-stock alert</td><td>A sold-out product returns to the shelf</td></tr></tbody></table></div>
+<p>Enable <strong>Use as the live transactional email override</strong> and publish: the sender checks for a published design with the matching key before falling back to its built-in template. Only one live override per key can exist - publishing another deactivates the previous one. HTML block fields are cleaned with the CMS allow-list on save and URLs are scheme-checked.</p>
 
 <h2 id="providers">Providers</h2>
 <div class="table-wrap"><table><thead><tr><th>Provider</th><th>Settings</th></tr></thead><tbody><tr><td>SMTP</td><td>Host, port, user, password, TLS/SSL</td></tr><tr><td>SendGrid</td><td>API key</td></tr><tr><td>Mailgun</td><td>API key + domain</td></tr><tr><td>Postmark</td><td>Server token</td></tr><tr><td>Console</td><td>Development only - prints to stdout</td></tr></tbody></table></div>
@@ -110,7 +126,7 @@
       <a href="https://www.codester.com/dakidarts/" target="_blank" rel="noopener">Codester</a>
       <a href="sitemap.xml">Sitemap</a>
     </div>
-    <p class="footer-copy">© 2026 Dakid Arts. MarkO 1.0.0. Documentation built 2026-12-15.</p>
+    <p class="footer-copy">© 2026 Dakid Arts. MarkO 1.0.0. Documentation built 2026-12-16.</p>
   </div>
 </footer>
 <dialog class="lightbox" id="lightbox" aria-label="Screenshot preview">

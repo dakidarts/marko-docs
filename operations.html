@@ -71,7 +71,7 @@
   <h1>Operations</h1>
   <p>The day-to-day tour of Space, the staff console.</p>
   <div class="page-meta">
-    <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg> Updated 2026-12-15</span>
+    <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg> Updated 2026-12-16</span>
     <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2Z"/></svg> MarkO 1.0.0</span>
     <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m12 2 9 5-9 5-9-5Z"/><path d="m3 12 9 5 9-5"/><path d="m3 17 9 5 9-5"/></svg> Django 5.2</span>
   </div>
@@ -116,19 +116,36 @@
 </figure>
 
 <h2 id="media">Media</h2>
+<p>The media library is a full asset manager: a facet rail for folders, kinds and storage; search, folder and kind filters with sorting; a responsive asset grid with multi-file upload progress; and 24-per-page pagination. Clicking any asset opens a right-side drawer with a large preview, telemetry (dimensions, size, mime, uploader, URL, usage references, folder, tags, CDN state) and actions (edit metadata, copy URL, open original, download, regenerate, delete).</p>
 <figure class="shot">
-  <button class="shot-frame" type="button" data-lightbox="assets/screens/media-library.png" data-caption="The media library grid with upload modal" aria-label="Enlarge: The media library grid with upload modal">
-    <img src="assets/screens/media-library.png" alt="The media library grid with upload modal" loading="lazy" width="1440" height="900">
+  <button class="shot-frame" type="button" data-lightbox="assets/screens/media-library.png" data-caption="Media library with folders, kinds and storage status" aria-label="Enlarge: Media library with folders, kinds and storage status">
+    <img src="assets/screens/media-library.png" alt="Media library with folders, kinds and storage status" loading="lazy" width="1440" height="900">
     <span class="shot-zoom"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"></path></svg></span>
   </button>
-  <figcaption>The media library grid with upload modal</figcaption>
+  <figcaption>Media library with folders, kinds and storage status</figcaption>
 </figure>
+<figure class="shot">
+  <button class="shot-frame" type="button" data-lightbox="assets/screens/media-drawer.png" data-caption="The asset drawer with telemetry and actions" aria-label="Enlarge: The asset drawer with telemetry and actions">
+    <img src="assets/screens/media-drawer.png" alt="The asset drawer with telemetry and actions" loading="lazy" width="1440" height="900">
+    <span class="shot-zoom"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"></path></svg></span>
+  </button>
+  <figcaption>The asset drawer with telemetry and actions</figcaption>
+</figure>
+<p>Public media resolves local disk, S3 + CloudFront or CDN-only at runtime from the environment (or the StorageSettings singleton in Settings). <code>python manage.py sync_media_cdn</code> uploads local assets and the public media tree to S3 and records their CDN URL; use <code>--dry-run</code> to preview. The same library powers a reusable picker (<code>window.MarkoMediaPicker</code>) used by the Email Studio, Banner Studio and Content Studio.</p>
 
 <h2 id="support">Support &amp; inbox</h2>
 <p>Contact form messages arrive in <strong>Inbox</strong> with a status (new / read / replied / closed / spam) and a reply box. Support tickets are threaded conversations with priority, assignee and canned responses.</p>
 
-<h2 id="banners">Banners</h2>
-<p>Banners have a slot (announcement, home hero, promo, shop top, sidebar, checkout, popup), a schedule window, and impression/click counters. The announcement slot renders on every page.</p>
+<h2 id="banners">Banner Studio</h2>
+<p>Banners open in a dedicated three-pane studio (<code>/space/banners/studio/&lt;uuid&gt;/</code>) with 12 templates: announcement bar, plain and urgent notices, home hero, promo strip, shop top, image popup, image + text popup, video popup, newsletter popup, exit-intent popup and text popup. Three panes give you the template/layer list, a live desktop/tablet/mobile and light/dark preview, and a context-specific inspector (copy, image or video from the media library, CTA buttons, colours, scheduling, popup frequency, delay and exit-intent rules).</p>
+<figure class="shot">
+  <button class="shot-frame" type="button" data-lightbox="assets/screens/banner-studio.png" data-caption="Banner Studio: template list, live preview and inspector" aria-label="Enlarge: Banner Studio: template list, live preview and inspector">
+    <img src="assets/screens/banner-studio.png" alt="Banner Studio: template list, live preview and inspector" loading="lazy" width="1440" height="900">
+    <span class="shot-zoom"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"></path></svg></span>
+  </button>
+  <figcaption>Banner Studio: template list, live preview and inspector</figcaption>
+</figure>
+<p>Popups respect frequency (session or local), delay, exit intent and path rules, are keyboard and screen-reader friendly (Escape, focus handling, reduced motion), support muted looping video with a poster and pause control, and record impressions and clicks through the banner tracking endpoint. Home hero, promo strip, shop top and announcement slots render through template tags on the matching pages.</p>
 
 <h2 id="audit">Audit &amp; health</h2>
 <p>Every console write is logged with actor, path, IP and user agent. The health page checks the database, cache, media storage, email and license state - and <code>/health/</code> returns the same as JSON for monitors.</p>
@@ -149,7 +166,7 @@
       <a href="https://www.codester.com/dakidarts/" target="_blank" rel="noopener">Codester</a>
       <a href="sitemap.xml">Sitemap</a>
     </div>
-    <p class="footer-copy">© 2026 Dakid Arts. MarkO 1.0.0. Documentation built 2026-12-15.</p>
+    <p class="footer-copy">© 2026 Dakid Arts. MarkO 1.0.0. Documentation built 2026-12-16.</p>
   </div>
 </footer>
 <dialog class="lightbox" id="lightbox" aria-label="Screenshot preview">
